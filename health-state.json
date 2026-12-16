@@ -97,8 +97,8 @@
       "last_status": "可用"
     },
     "api.xcvts.cn": {
-      "consecutive_failures": 1,
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_status": "可用"
     },
     "api.xinghai-backend.cn": {
       "consecutive_failures": 2,
@@ -182,7 +182,7 @@
     },
     "mcp.nianxinxz.com": {
       "consecutive_failures": 0,
-      "last_status": "可用"
+      "last_status": "异常"
     },
     "metings.qjqq.cn": {
       "consecutive_failures": 0,
@@ -225,12 +225,12 @@
       "last_status": "异常"
     },
     "musicserver.haitangw.cc": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "last_status": "异常"
     },
     "ncm.kangqiovo.com": {
-      "consecutive_failures": 0,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_status": "异常"
     },
     "nmobi.kuwo.cn": {
       "consecutive_failures": 0,
@@ -324,7 +324,7 @@
     "flower": "异常",
     "grass": "异常",
     "helloworld": "可用",
-    "huanyin": "异常",
+    "huanyin": "可用",
     "huibq": "失效",
     "hyw": "可用",
     "ikun": "失效",
@@ -336,5 +336,5 @@
     "xinghai": "可用",
     "xinglan": "可用"
   },
-  "updated_at": "2026-12-15 21:07"
+  "updated_at": "2026-12-16 15:49"
 }
